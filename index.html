@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Odliczanie do przerwy</title>
+    <!-- Załączenie arkusza stylów CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Odliczanie Szkolne</h1>
+        <!-- Miejsce na status: np. "Trwa lekcja 4", "Przerwa przed lekcją 5" -->
+        <div id="status" class="status">Ładowanie...</div>
+        <!-- Główny zegar odliczający -->
+        <div id="timer" class="timer">00:00:00</div>
+        <!-- Dodatkowe informacje o czasie zakończenia/rozpoczęcia -->
+        <div id="lesson-info" class="lesson-info"></div>
+    </div>
+    <!-- Załączenie skryptu JS na końcu body, by HTML zdążył się załadować -->
+    <script src="script.js"></script>
+</body>
+</html>
